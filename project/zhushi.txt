@@ -1,0 +1,17 @@
+project/
+├── testcases/               # 测试用例层
+│   ├── order_test.py         # 订单模块测试用例
+│   └── product_test.py       # 商品模块测试用例
+├── utils/                   # 工具层
+│   ├── excel_reader.py       # Excel数据读取封装
+│   ├── request_handler.py    # 请求发送封装
+│   └── report_generator.py   # 报告生成工具
+├── config/
+│   ├── config.ini            # 数据库/接口配置
+│   └── headers.json          # 请求头模板
+├── test_data/               # 数据驱动层
+│   ├── order_data.xlsx       # 订单测试数据集
+│   └── product_data.xlsx     # 商品测试数据集
+├── logs/                    # 执行日志
+├── reports/                 # HTML测试报告
+└── requirements.txt          # 依赖库
