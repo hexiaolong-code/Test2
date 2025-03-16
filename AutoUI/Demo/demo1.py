@@ -27,4 +27,4 @@ class OrderTest(unittest.TestCase):
 
         # 数据一致性断言：金额计算
         expected_total = sum(item["price"] * item["quantity"] for item in case[1]["items"])
-        self.assertEqual(response["body"]["total_amount"], expected_total, "订单金额不一致111")
+        self.assertEqual(response["body"]["total_amount"], expected_total, "订单金额不一致111565006")
